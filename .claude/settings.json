@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 list *)",
+      "Bash(tesseract --version)",
+      "Bash(pip3 install *)"
+    ]
+  }
+}
